@@ -1,0 +1,3 @@
+ONEKEY_ID,PRESCRIBER_NAME,PROVINCE,SPECIALITY_DESC,CITY,RX_VOL,had_campaign_call,baseline_rx_sum,rx_segment,response_score,recommended
+ID000160,Prescriber_159,ON,Family Medicine,Orillia,378.387,0,378.387,0,0.9846412402440969,1
+ID000316,Prescriber_315,ON,Family Medicine,Barrie,376.772,0,376.772,0,0.9846412402440969,1
